@@ -1,0 +1,12 @@
+# Java compiled files
+*.class
+
+# VS Code settings
+.vscode/
+
+# JavaFX SDK
+javafx-sdk-*/
+
+# OS files
+.DS_Store
+Thumbs.db
